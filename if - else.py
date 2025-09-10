@@ -1,3 +1,5 @@
+
+'''
 numero = int(input("Digite um número: "))
 
 if numero > 0:
@@ -88,3 +90,23 @@ if velocidade <= 50:
 else:
     print("Pode preparar o bolso")
     
+num = int(input("Digite um número de 1 a 100"))
+if num <= 0 and num >= 101:
+    print("Não seguiu os termos requisitados")
+else:
+    print("Você selecionou um número entre 1 a 100")
+
+soma = int(input("Qual valor multiplicado a ele mesmo equivale ao número exato de 100? "))
+if soma == 10:
+    print("Esse número traz o valor igual a resposta exigida")
+else:
+    print("Esse número traz o valor diferente da resposta exigida")
+'''
+
+vogais = input("Me informe uma vogal")
+
+if vogais == "aeiou":
+    print("Correto!")
+else:
+    print("Errado, esse número é uma consoante.")
+
